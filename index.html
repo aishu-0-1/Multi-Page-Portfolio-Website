@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- TODO 4: every page needs its own title and its own description, because they are what a search
+       result shows: the title as the blue link, the description as the lines under it. Give this page:
+         - a title that says whose site it is and what they do: Kavya Menon - web developer in training;
+         - a meta name="description" of 50 to 160 characters that says what a visitor finds here.
+       Then do the same in projects.html, about.html and contact.html, each with its own words. The title
+       of the 404 page is enough there: Page not found - Kavya Menon. -->
+  <title>Kavya Menon</title>
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+
+  <!-- TODO 1: the header and the footer that every page shares. Write them here first:
+         header with class="site-head", holding
+           - a link to index.html with class="site-name": Kavya Menon (your name, later);
+           - a nav with class="site-nav" and aria-label="Main", holding a ul with four li, each with a link:
+             Home (index.html), Projects (projects.html), About (about.html), Contact (contact.html).
+             The link of the page you are on gets aria-current="page": here, Home.
+         footer with class="site-foot" (at the end of the body), holding a p with the name and a link to
+           the email address: Kavya Menon, Kochi. Email: kavya.menon@example.com (as a mailto: link).
+       Then copy both into the other four pages, in the same places, and in each page move
+       aria-current="page" to that page's own link (the 404 page has none). check.mjs compares the copies. -->
+
+  <main id="main" class="page">
+    <section class="hero">
+      <p class="eyebrow">Web developer in training</p>
+      <h1>Hi, I am Kavya. I build small websites that load fast and work for everyone.</h1>
+      <p class="lead">Landing pages, small JavaScript apps and pages that talk to public APIs, written by hand
+        and tested with a keyboard and a screen reader.</p>
+      <p class="actions">
+        <a class="button" href="projects.html">See my projects</a>
+        <a class="button quiet" href="contact.html">Get in touch</a>
+      </p>
+    </section>
+
+    <section class="featured" aria-labelledby="featured-title">
+      <h2 id="featured-title">Latest project</h2>
+      <!-- TODO 5 (with the screenshots on projects.html): this picture is the full-size screenshot, straight
+           from the screen. Make a smaller copy in images/ as the guide shows (1200 pixels wide, WebP), then
+           point src at the copy and set width and height to the copy's size. This is the first picture on
+           the first screen, so it is NOT lazy: the browser should fetch it at once. -->
+      <figure>
+        <img src="originals/kettle-lane.png" width="2160" height="1350"
+             alt="The Kettle Lane home page: a big headline about chai and coffee, two buttons, and a drawing of a green kettle and two cups">
+        <figcaption>Kettle Lane, a landing page for a made-up cafe, with a menu that folds away on phones.
+          <a href="projects.html#kettle-lane">Read about it</a></figcaption>
+      </figure>
+    </section>
+  </main>
+
+</body>
+</html>
